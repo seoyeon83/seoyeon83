@@ -3,8 +3,8 @@
 **Cloud/Infra Engineer · SRE · Data Engineer · Platform Engineer**
 
 제약 안에서 돌아가는 구조를 설계하고 운영하는 엔지니어입니다.<br>
-AWS 인프라와 데이터 파이프라인을 설계하고, 모니터링과 알림을 붙여 실서비스로 운영해 왔습니다.<br>
-만든 뒤에도 장애와 오탐의 원인을 운영 데이터로 다시 확인하고, 고친 방법을 코드와 문서로 남깁니다.
+AWS 인프라와 데이터 파이프라인을 설계하고 모니터링과 알림을 붙여 실서비스로 운영해 왔습니다.<br>
+만든 뒤에도 장애와 오탐의 원인을 운영 데이터로 다시 확인하고 고친 방법을 코드와 문서로 남깁니다.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-seoyeon83.github.io-1F5FD1?style=flat-square&logo=githubpages&logoColor=white)](https://seoyeon83.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Seoyeon_Kim-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seoyeon-kim-b7369a305/)
